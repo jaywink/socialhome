@@ -3,8 +3,11 @@
 Changelog
 =========
 
-unreleased
-----------
+0.25.0 (2026-12-14)
+-------------------
+
+This release contains security fixes. We recommend updating immediately. A big thanks to ozgun kultekin,
+wakefield (wakefield.co), for reporting the issues to us responsibly.
 
 Added
 .....
