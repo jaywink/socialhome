@@ -300,7 +300,7 @@ faker==40.69.0
     # via
     #   -r requirements/requirements-dev.in
     #   factory-boy
-federation @ git+https://codeberg.org/socialhome/federation.git@783eca0c934a6bd35acf4043f2d2b189ac1ea665
+federation==0.29.0
     # via -r requirements/requirements.txt
 filelock==4.5.2
     # via

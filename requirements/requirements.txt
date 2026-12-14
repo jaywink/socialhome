@@ -199,7 +199,7 @@ enum-properties==2.8.4
     #   federation
 executing==2.3.0
     # via stack-data
-federation @ git+https://codeberg.org/socialhome/federation.git@783eca0c934a6bd35acf4043f2d2b189ac1ea665
+federation==0.29.0
     # via -r requirements/requirements.in
 filelock==4.5.2
     # via xapian-haystack
