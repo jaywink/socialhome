@@ -53,9 +53,9 @@ CSRF_TRUSTED_ORIGINS = [
 
 # STATICFILES
 # ------------------------------------------------------------------------------
-# Disable Django development runserver statics so we use whitenoise
+# Disable Django development runserver statics so we use servestatic
 # for Django admin statics similarly to production.
-INSTALLED_APPS = ("whitenoise.runserver_nostatic",) + INSTALLED_APPS
+INSTALLED_APPS = ("servestatic.runserver_nostatic",) + INSTALLED_APPS
 
 # django-debug-toolbar
 # ------------------------------------------------------------------------------
