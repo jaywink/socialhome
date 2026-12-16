@@ -52,6 +52,7 @@ validators
 xapian-haystack
 xapian-bindings-binary
 PyYAML
+whitenoise
 
 # Own markdownx fork for some tweaks:
 # - disable tab when ctrl down (https://github.com/neutronX/django-markdownx/pull/85)
