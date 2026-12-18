@@ -51,6 +51,12 @@ CSRF_TRUSTED_ORIGINS = [
     "http://localhost",
 ]
 
+# STATICFILES
+# ------------------------------------------------------------------------------
+# Disable Django development runserver statics so we use servestatic
+# for Django admin statics similarly to production.
+INSTALLED_APPS = ("servestatic.runserver_nostatic",) + INSTALLED_APPS
+
 # django-debug-toolbar
 # ------------------------------------------------------------------------------
 if env.bool("DJANGO_DEBUG_TOOLBAR", default=True):

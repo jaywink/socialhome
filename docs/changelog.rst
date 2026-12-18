@@ -3,6 +3,14 @@
 Changelog
 =========
 
+unreleased
+----------
+
+Fixed
+.....
+
+* Fix broken Django admin static files.
+
 0.25.0 (2026-12-14)
 -------------------
 

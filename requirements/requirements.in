@@ -48,6 +48,7 @@ python-slugify
 pytz
 raven
 redis<7.2
+servestatic[brotli,minify]
 validators
 xapian-haystack
 xapian-bindings-binary
